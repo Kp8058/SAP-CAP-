@@ -1,0 +1,20 @@
+{
+ "xsappname": "S4HANA",
+ "tenant-mode": "dedicated",
+ "scopes": [
+  {
+   "name": "$XSAPPNAME.User",
+   "description": "User Scope"
+  }
+ ],
+ "attributes": [],
+ "role-templates": [
+  {
+   "name": "User",
+   "description": "User Role",
+   "scope-references": [
+    "$XSAPPNAME.User"
+   ]
+  }
+ ]
+}
